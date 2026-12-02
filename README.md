@@ -126,32 +126,19 @@ A curated list of the best open-source AI root cause analysis (RCA) & AIOps soft
 
 ## SaaS / Hosted Platforms
 
-
-
-* [Datadog Watchdog (AI Root Cause Analysis)](https://datadoghq.com) - Always-on algorithmic observability engine that automatically detects anomalies, correlates faulty deployments/metrics/logs, and identifies root causes.
-
-* [Dynatrace Davis AI](https://dynatrace.com) - Hypermodal AI engine combining causal, predictive, and generative AI with Smartscape topology to deliver deterministic root-cause analysis.
-
-* [Moogsoft (Dell Technologies)](https://moogsoft.com) - Enterprise AI-driven observability and AIOps platform specializing in alert noise reduction, event correlation, and automated root-cause isolation.
-
-* [BigPanda](https://bigpanda.io) - AI-powered IT operations and event correlation platform turning noisy infrastructure alerts into actionable incidents with probable root-cause insights.
-
-* [New Relic AI](https://newrelic.com) - Full-stack observability AI assistant providing guided root-cause analysis, error explanations, and natural-language NRQL troubleshooting.
-
-* [Shoreline.io (NVIDIA)](https://shoreline.io) - Incident automation and remediation platform enabling SREs to debug across fleets in real time and automate recurring root-cause fixes.
-
-* [Resolve AI](https://resolve.ai) - Autonomous AI production engineer that investigates alerts, navigates codebases and live telemetry, and identifies root causes across cloud environments.
-
-* [Traversal](https://traversal.com) - Autonomous AI SRE and root-cause investigation platform that correlates telemetry, deployments, and system topology to resolve complex production incidents.
-
-* [Incident.io](https://incident.io) - Modern incident management platform featuring AI-assisted incident summaries, Slack/Teams workflows, and automated post-incident analysis.
-
-* [Rootly](https://rootly.com) - AI-native incident management and on-call platform automating alert triage, Slack war rooms, root-cause timelines, and postmortems.
-
-* [LogicMonitor Edwin AI](https://logicmonitor.com) - Enterprise AIOps agent that correlates alerts, predicts outages, and summarizes hybrid infrastructure root causes.
-
-* [PagerDuty AIOps & Advance](https://pagerduty.com) - Event intelligence and generative AI incident response suite reducing alert noise and surfacing probable root causes and remediation steps.
-
-* [Zebrium (ScienceLogic)](https://sciencelogic.com) - Machine-learning log analysis platform that automatically detects software incidents and surfaces root-cause log events without manual rules.
-
-* [Causely](https://causely.ai) - Causal AI platform that continuously models application topology and cause-and-effect relationships to pinpoint real-time performance root causes.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Shoreline.io (NVIDIA)](https://shoreline.io) | Incident automation and remediation platform enabling SREs to debug across fleets in real time and automate recurring root-cause fixes. | Integrated into NVIDIA Mission Control / NVIDIA AI Enterprise (pay-as-you-go cloud GPU tiers) | 90-day free trial (NVIDIA AI Enterprise); no permanent free tier | Acquired by NVIDIA (~$100M acq; NVIDIA multi-trillion market cap) |
+| [Moogsoft (Dell Technologies)](https://moogsoft.com) | Enterprise AI-driven observability and AIOps platform specializing in alert noise reduction, event correlation, and automated root-cause isolation. | ~$417–$833/month (Essentials base package) | Sales-gated PoC / demo only; no self-serve free tier or trial | Dell Technologies (~$195B market cap / ~$179B TTM revenue) |
+| [Datadog Watchdog (AI Root Cause Analysis)](https://datadoghq.com) | Always-on algorithmic observability engine that automatically detects anomalies, correlates faulty deployments/metrics/logs, and identifies root causes. | $15/host/month (Infra Pro, annual); APM $31/host/month | Permanent Free tier (up to 5 hosts, 1-day metric retention); 14-day full platform trial | ~$4.3B TTM revenue ($3.43B FY25) |
+| [Dynatrace Davis AI](https://dynatrace.com) | Hypermodal AI engine combining causal, predictive, and generative AI with Smartscape topology to deliver deterministic root-cause analysis. | $7/host/month (Foundation); $29/host/month (Infra); $58/8 GiB host/month (Full-Stack) | 15-day full platform free trial; no permanent free tier | ~$13.5B–$14B market cap / $2.02B FY26 revenue |
+| [New Relic AI](https://newrelic.com) | Full-stack observability AI assistant providing guided root-cause analysis, error explanations, and natural-language NRQL troubleshooting. | $0.40/GB data ingest (beyond free limit) + $49/month Core user | Permanent Free tier: 100 GB/month data ingest, 1 full user, unlimited basic users, 500 synthetic checks/mo | $6.5B acquisition valuation / ~$1B revenue |
+| [LogicMonitor Edwin AI](https://logicmonitor.com) | Enterprise AIOps agent that correlates alerts, predicts outages, and summarizes hybrid infrastructure root causes. | $16/Hybrid Unit/month (Essentials, annual); $53/Hybrid Unit/month (Signature + Edwin AI) | 14–15 day free trial; no permanent free tier | ~$2.4B valuation |
+| [Resolve AI](https://resolve.ai) | Autonomous AI production engineer that investigates alerts, navigates codebases and live telemetry, and identifies root causes across cloud environments. | Enterprise contract (custom quote based on telemetry & scale) | Sales-gated pilot / demo only; no public self-serve free tier | $1.5B valuation ($190M+ raised) |
+| [BigPanda](https://bigpanda.io) | AI-powered IT operations and event correlation platform turning noisy infrastructure alerts into actionable incidents with probable root-cause insights. | Starts at 20,000 Universal Credits (~$230K+/yr enterprise; legacy ~$6K/yr) | Sales-gated Proof of Value (POV) only; no self-serve free tier or trial | $1.2B valuation (~$67M–$80M+ est. ARR) |
+| [PagerDuty AIOps & Advance](https://pagerduty.com) | Event intelligence and generative AI incident response suite reducing alert noise and surfacing probable root causes and remediation steps. | $21/user/month (Pro, annual); $2,800/year (Reliability Platform Starter w/ AIOps) | Permanent Free tier: up to 5 users, 1 schedule, 1 escalation policy, 100 SMS/phone/month | ~$1.1B–$1.2B market cap / $493M FY26 revenue |
+| [Traversal](https://traversal.com) | Autonomous AI SRE and root-cause investigation platform that correlates telemetry, deployments, and system topology to resolve complex production incidents. | Enterprise contract (custom quote based on log volume & microservices) | Sales-gated pilot / demo only; no public self-serve free tier | $1B valuation ($173M raised) |
+| [Zebrium (ScienceLogic)](https://sciencelogic.com) | Machine-learning log analysis platform that automatically detects software incidents and surfaces root-cause log events without manual rules. | ~$5/device/month (ScienceLogic Standard / Skylar One) | Sales-gated Test Drive / PoC only; no permanent free tier | ~$837M valuation / ~$100M ARR (ScienceLogic) |
+| [Incident.io](https://incident.io) | Modern incident management platform featuring AI-assisted incident summaries, Slack/Teams workflows, and automated post-incident analysis. | $15/user/month (Team, annual) + $10–$12/user/month On-Call | Permanent Free tier: up to 5 users, 1 on-call schedule, 1 workflow, 1 status page | ~$250M–$400M valuation (~$10M–$20M est. ARR) |
+| [Rootly](https://rootly.com) | AI-native incident management and on-call platform automating alert triage, Slack war rooms, root-cause timelines, and postmortems. | $20/user/month (Incident Response) + $20/user/month (On-Call) | 14-day free trial; $1/yr Startup plan (<25 employees); no permanent free tier | ~$48M valuation (~$4M–$8M est. ARR) |
+| [Causely](https://causely.ai) | Causal AI platform that continuously models application topology and cause-and-effect relationships to pinpoint real-time performance root causes. | $2,000/month (Professional, up to 500 services) | 30-day self-serve free trial (up to 500 services); no permanent free tier | $11M+ raised (Seed) |
